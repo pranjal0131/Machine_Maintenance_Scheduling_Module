@@ -1,0 +1,12 @@
+name,location,status
+Cutter A1,Line 1,ACTIVE
+Lathe B3,Line 2,ACTIVE
+Press C7,Line 3,ACTIVE
+Grinder D2,Line 4,ACTIVE
+Drill E5,Line 1,UNDER_MAINTENANCE
+Welder F9,Line 2,ACTIVE
+Milling G4,Line 3,ACTIVE
+Shearer H6,Line 4,DOWN
+Router I8,Line 2,ACTIVE
+Press J2,Line 5,ACTIVE
+Cutter K3,Line 6,ACTIVE

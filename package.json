@@ -1,0 +1,12 @@
+{
+  "name": "machine-maintenance-local",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix services/machine_service install && npm --prefix services/maintenance_service install && npm --prefix services/notification_service install && npm --prefix frontend install",
+    "dev": "npx concurrently \"node services/machine_service/src/index.js\" \"node services/maintenance_service/src/index.js\" \"node services/notification_service/src/index.js\" \"cd frontend && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

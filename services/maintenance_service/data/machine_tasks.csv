@@ -1,0 +1,11 @@
+task_id,machine_name,task_type,priority,due_date,status,completed_at,remarks
+t1,Cutter A1,Initial Inspection,LOW,2026-02-01,COMPLETED,2026-02-01,All good
+t2,Cutter A1,Belt Check,MEDIUM,2026-02-10,SCHEDULED,,Check tension
+t3,Lathe B3,Oil Change,HIGH,2026-01-28,SCHEDULED,,Required ASAP
+t4,Press C7,Safety Check,LOW,2026-02-05,COMPLETED,2026-02-05,Verified
+t5,Grinder D2,Coolant Replace,MEDIUM,2026-02-08,SCHEDULED,,Bring spare
+t6,Drill E5,Calibration,HIGH,2026-01-30,SCHEDULED,,Urgent calibration
+t7,Welder F9,Nozzle Replace,LOW,2026-02-12,SCHEDULED,,
+t8,Milling G4,Alignment,MEDIUM,2026-02-03,COMPLETED,2026-02-03,Adjusted
+t9,Shearer H6,Hydraulics Check,HIGH,2026-01-20,SCHEDULED,,Hydraulic leak
+t10,Router I8,Belt Inspection,LOW,2026-02-15,SCHEDULED,,

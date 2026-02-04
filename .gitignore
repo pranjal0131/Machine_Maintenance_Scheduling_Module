@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+dist/
+.vscode/
+.DS_Store
+**/node_modules
+**/.env
+**/coverage
+**/*.log
+postgres-data/
+# local sqlite DB files
+*.sqlite
+**/database.sqlite
